@@ -57,7 +57,7 @@ Creates a single AWS IAM managed policy from a JSON policy document. This atom i
 
 ```hcl
 module "lambda_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-policy-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-policy-aws.git?ref=v1.1.0"
 
   namespace   = "acme"
   environment = "prod"
